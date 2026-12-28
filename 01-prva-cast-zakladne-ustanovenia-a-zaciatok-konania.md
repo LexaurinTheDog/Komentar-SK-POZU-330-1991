@@ -28,6 +28,17 @@ Odsek 2 rozlišuje dve zložky pozemkových úprav. Zložka podľa písmena a) j
 
 Príklad: V katastrálnom území s tisíckami drobných spoluvlastníckych podielov sa vykonajú pozemkové úpravy; výsledkom je nielen menší počet väčších a prístupných pozemkov, ale aj nová sieť poľných ciest a vetrolamov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/20/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-20-2024.md)
+  > „podmienky pre racionálne hospodárenie je potrebné posudzovať nielen z hľadiska jednotlivých vlastníkov, ale tiež k celku a vo vzťahu ku všetkým vlastníkom. Nemožno ich posudzovať výlučne jednotlivo a individuálne; racionálnejšie hospodárenie i s ohľadom na už spomenutý verejný záujem, musí byť väčšinový.“
+- *NSS SR* [6Svk/31/2023](https://obcan.justice.sk/content/public/item/20de7cfb-30aa-467e-8a2d-7ec4ed01b3bf) — 29. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-31-2023.md)
+  > „Rovnako tak je potrebné zdôrazniť, že účelom pozemkových úprav nie je riešenie medziľudských sporov spoluvlastníkov dotknutých pozemkov.“
+  >
+  > „Ostatne, jedine, čo žalobca namietal, bola neefektívnosť pozemkových úprav a ich neracionalita z dôvodu, že ich výsledkom nebol stav, kedy by bol výlučným vlastníkom pozemkov pod budovami v jeho vlastníctve. Takýto stav však, sám osebe, nekoliduje s ustanovením § 1 ods. 1 zákona č. 330/1991 Zb.“
+- *NS SR* [3Sžrk/1/2020](https://obcan.justice.sk/content/public/item/39b8877d-ecff-4dea-b4f6-7aac1e77d30c) — 12. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžrk-1-2020.md)
+  > „Ponechanie pôvodného spoluvlastníckeho vzťahu k pozemku v hospodárskom dvore v kombinácii s rozdielnym vlastníkom stavby (Poľnohospodárska budova) v rámci pozemkových úprav by bolo v rozpore so zásadou racionálneho priestorového usporiadania pozemkového vlastníctva nehnuteľného poľnohospodárskeho majetku podľa § 1 ods. 1 zákona SNR č. 330/1991 Zb.“
+
 ### § 2 — Dôvody pozemkových úprav
 
 **Znenie predpisu:**
@@ -83,6 +94,11 @@ Dôvody možno zoskupiť. Historické a vlastnícke dôvody predstavujú písmen
 Odseky 2 a 3 určujú, kedy okresný úrad pozemkové úpravy **nariaďuje** (z úradnej povinnosti pri dôvodoch podľa písmen a), c) až g) a i)) a kedy ich **povoľuje** (na návrh pri ostatných dôvodoch). Rozlíšenie má význam pre začatie konania podľa § 7, pre opravné prostriedky (napr. § 4 ods. 5) a pre úhradu nákladov podľa § 18 a nasl.
 
 Odsek 4 zakazuje kombinovať viac dôvodov v jednom konaní; každý dôvod si vyžaduje samostatné konanie so zodpovedajúcim obvodom. Odseky 5 a 6 obsahujú legálne definície osídlenia a hospodárskeho dvora, ktoré sa uplatnia najmä v § 8g a § 8h. Pri hospodárskom dvore je rozhodujúce, že stavby poľnohospodárskych podnikov boli na združených pozemkoch zriadené do 24. júna 1991.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/28/2023](https://obcan.justice.sk/content/public/item/48360b2a-595e-4c28-b410-5cc150b09b14) — 26. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-28-2023.md)
+  > „Na námietku nenaplnenia účelu pozemkových úprav v zmysle § 2 ods. 1 písm. a) zákona č. 330/1991 Zb., ktorú žalobkyňa spájala primárne s tým, že sa neodstraňujú prekážky užívania jej pozemkov, správny súd reagoval vysvetlením, že žalovaný musí dbať o zosúladenie záujmov všetkých účastníkov pozemkových úprav, nielen niektorého z nich. Aj podľa kasačného súdu je z podaní žalobkyne zrejmé, že ciele pozemkových úprav ako procesu uvedené v § 2 ods. 1 cit. zák. nesprávne identifikuje so svojimi vlastnými cieľmi. Preto odpoveď správneho súdu, ktorá zdôraznila kolektívny rozmer pozemkových úprav, ktoré ako celok majú naplniť tieto ciele, je dostatočná.“
 
 ### § 3 — Obvod pozemkových úprav
 
@@ -479,6 +495,11 @@ Odsek 3 nadväzuje na § 6 ods. 11: rozhodnutie vyzýva vlastníkov trvalých po
 Odseky 4 a 5 upravujú doručovanie: pri menej ako 50 účastníkoch do vlastných rúk, inak verejnou vyhláškou. Okresný úrad navyše neformálne informuje známych vlastníkov so známym pobytom. Odsek 6 vylučuje opravný prostriedok proti rozhodnutiu o nariadení. Odsek 7 ukladá uviesť predpokladaný termín schválenia vykonania projektu, aby sa nájomcovia mohli pripraviť na zánik nájomných vzťahov k pôvodným pozemkom. Odsek 8 vylučuje nariadenie aj povolenie v katastrálnych územiach, kde nebol zapísaný register obnovenej evidencie pozemkov; pozemkové úpravy teda nadväzujú na predchádzajúce usporiadanie evidencie.
 
 Príklad: V obvode je 1 200 účastníkov. Rozhodnutie o povolení sa preto oznamuje verejnou vyhláškou a okresný úrad zároveň rozošle informáciu známym vlastníkom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/31/2025](https://obcan.justice.sk/content/public/item/a4ad8abb-346c-4343-b7ec-0db5086b7d4e) — 13. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-31-2025.md)
+  > „register obnovenej evidencie pozemkov bol zapísaný do registra nehnuteľností, preto nebola dôvodná námietka sťažovateľky, že pozemkové úpravy boli nariadené v rozpore s ustanovením § 8 ods. 8 Zákona č. 330/1991 Zb. o pozemkových úpravách, podľa ktorého v katastrálnych územiach, v ktorých nebol zapísaný register obnovenej evidencie pozemkov, okresný úrad pozemkové úpravy nenariadi ani nepovolí.“
 
 ### § 8a — Zastavenie konania
 

@@ -94,6 +94,13 @@ Odseky 3 až 8 obsahujú pravidlá oceňovania. Hodnota pozemku sa určuje podľ
 
 Odseky 9 až 13 upravujú návrh miestneho územného systému ekologickej stability, ktorý vypracúva odborne spôsobilá osoba, a všeobecné zásady funkčného usporiadania územia. Tie musia byť v súlade so záväznou časťou územnoplánovacej dokumentácie a opierajú sa o prieskumy dopravy, vodného režimu, ochrany prírody či štruktúry podnikov (ods. 11). Podkladom je aj program starostlivosti o lesy. Odseky 14 a 15 upravujú prevzatie hranice obvodu do katastra a rozdelenie pozemku, ktorým hranica prechádza.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/8/2024](https://obcan.justice.sk/content/public/item/ce859406-9e75-4c29-be3e-63b61e7d9ba9) — 29. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-8-2024.md)
+  > „Určenie dňa však môže vyplynúť aj z iných skutočností. Primárne je to deň vydania schváleného registra pôvodného stavu. Ak však voči údajom registra pôvodného stavu neboli podané žiadne námietky alebo týmto nebolo vyhovené, môže vo svojej podstate deň schválenia splývať s dňom zverejnenia registra pôvodného stavu. Vzhľadom na deklaratívny charakter opatrenia, ktorým sa schvaľuje register pôvodného stavu, však formálne neuvedenie konkrétneho dňa schválenia nemá materiálny dopad vo vzťahu k zákonnosti. Tento záver má jednoznačnú oporu“
+  >
+  > „v (prvej) vete za bodkočiarkou § 9 ods. 2 zákona č. 330/1991 Zb., ktorá upravuje režim aktualizácie schváleného registra pôvodného stavu na základe nasledovných zmien právnych vzťahov, ku ktorým došlo po schválení registra pôvodného stavu, pričom podkladom budú aktuálne údaje z katastra nehnuteľností.“
+
 ### § 10 — Prerokúvanie úvodných podkladov
 
 **Znenie predpisu:**
@@ -133,6 +140,11 @@ Odseky 4 až 7 sa týkajú všeobecných zásad funkčného usporiadania územia
 Odseky 8 a 9 obsahujú osobitný režim pre živelné pohromy: etapy sa riadia harmonogramom komisie zriadenej vládou a schválením zásad vzniká štátu, obci alebo správcovi ich majetku právo uskutočniť výstavbu navrhnutých spoločných zariadení vo verejnom záujme. Odsek 10 ukladá doručiť schválené podklady združeniu účastníkov do 15 dní.
 
 Príklad: Vlastník namieta, že register pôvodného stavu uvádza pri jeho pozemku nižšiu bonitu. O tejto námietke rozhodne okresný úrad; ak by však tvrdil, že mu patrí pozemok zapísaný na suseda, bude odkázaný na súd.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/8/2024](https://obcan.justice.sk/content/public/item/ce859406-9e75-4c29-be3e-63b61e7d9ba9) — 29. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-8-2024.md)
+  > „pozemkové úpravy upravené zákonom č. 330/1991 Zb. majú povahu administratívneho konania pozostávajúceho z viacerých etáp a (pod)etáp, pričom (právoplatné) ukončenie jednej etapy (pod)etapy je predpokladom pre nastúpenie nasledujúcej, - rozlišovanie medzi jednotlivými etapami a (pod)etapami pozemkových úprav má vo vzťahu k správnemu súdnictvu zásadný význam, pretože v rámci správneho súdneho prieskumu rozhodnutia alebo opatrenia vydaného v určitej etape, resp. (pod)etape nemôžu byť preskúmavané tie skutočnosti, ktoré už boli predmetom rozhodovania v predchádzajúcej etape alebo (pod)etape pozemkových úprav. Pri schvaľovaní registra pôvodného stavu podľa § 10 ods. 3 zákona č. 330/1991 Zb. nie je orgán pozemkových úprav preto oprávnený preskúmavať zákonnosť rozhodnutia o námietkach účastníkov pozemkových úprav proti údajom z registra pôvodného stavu, resp. vybavenia týchto námietok, - schválený register pôvodného stavu predstavuje deklaratórne opatrenie orgánu verejnej správy podľa § 3 ods. 1 písm. c) SSP.“
 
 ### § 11 — Vyrovnanie
 
@@ -262,6 +274,12 @@ Ostatné odseky upravujú kúpu pozemkov štátom (ods. 17), náhradu za pozemky
 
 Príklad: Vlastník mal pozemky v hodnote 10 000 eur a výmere 2 ha. Nové pozemky v hodnote 9 300 eur a výmere 1,92 ha (po odpočítaní príspevku) sú primerané, ak zásady neurčujú inak; pri hodnote 8 800 eur by bol potrebný jeho písomný súhlas.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/12/2013](https://obcan.justice.sk/content/public/item/bb788107-3620-49a6-be8d-0148b88a39d8) — 18. 2. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-12-2013.md)
+  > „Zároveň v súlade s riadne schválenými a teda platnými a záväznými ZUNP, ako aj v súlade s ustanovením § 11 ods. 19 zákona č. 330/1991 Zb. sa malo vlastníctvo k takémuto zariadeniu previezť na obec. Náhradou za uvedené prevedenie vlastníckeho práva (resp. obmedzenie vlastníckeho práva žalobcu) bolo vecné plnenie obce … a to správa a údržba uvedenej cesty. Nemožno preto dať za pravdu žalobcovi, že došlo de facto k vyvlastneniu jeho pozemku bez náhrady a v rozpore so zákonmi i ústavou.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia účinného v roku 2013; nadobudnutie vlastníctva obcou k pozemkom so spoločnými zariadeniami a opatreniami za náhradu vo forme ich správy a údržby upravuje aj súčasný § 11 ods. 19.
+
 ### § 12 — Projekt pozemkových úprav
 
 **Znenie predpisu:**
@@ -333,6 +351,14 @@ Odsek 5 umožňuje po dohode s obcou vymedziť plochy na nepoľnohospodárske č
 Odsek 8 obsahuje pravidlo o príspevku: potrebu pozemkov na spoločné zariadenia znášajú všetci účastníci okrem tých, ktorí súhlasili s peňažným vyrovnaním, pomerne podľa nárokov na vyrovnanie; to isté platí pri prírastku či úbytku výmery z nového merania, a tu už bez výnimky. Pri živelných pohromách poskytuje pozemky štát; pozemky na verejné zariadenia poskytuje ten, komu prejdú do vlastníctva alebo správy. Odseky 9 a 10 upravujú obsah rozdeľovacieho plánu (grafická časť a register nového stavu vrátane údajov o porastoch) a požiadavku, aby projekt postačoval na projektovú dokumentáciu stavieb aj na zápis do katastra.
 
 Príklad: Ak spoločné zariadenia vyžadujú 20 ha a štát ani obec nemajú v obvode pozemky, vlastník, ktorého nárok predstavuje 1 % celkovej výmery, prispeje 0,2 ha.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/12/2013](https://obcan.justice.sk/content/public/item/bb788107-3620-49a6-be8d-0148b88a39d8) — 18. 2. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-12-2013.md)
+  > „Takto riadne a v súlade so zákonom schválené ZUNP sú súčasťou projektu pozemkových úprav a po schválení sú záväzné.“
+  >
+  > „Podľa názoru odvolacieho súdu bolo nesporným, že v predmetnej lesnej ceste ide o spoločné zariadenie slúžiace všetkým vlastníkom v obvode pozemkových úprav v zmysle § 12 ods. 4 zákona č. 330/1991 Zb.“
+  *Poznámka:* Odvolacím súdom je tu Najvyšší súd SR. ZUNP = zásady pre umiestnenie nových pozemkov.
 
 ### § 12a
 
@@ -437,6 +463,12 @@ Odsek 5 je kľúčový: dňom právoplatnosti rozhodnutia o schválení vykonani
 Odseky 6 a 7 upravujú záväznosť projektu pre účastníkov, rozhraničenie lesnej a poľnohospodárskej pôdy a zmeny druhu pozemku; projekt je podkladom pre územnoplánovaciu dokumentáciu a program starostlivosti o lesy a pri spoločných zariadeniach podľa § 12 ods. 4 písm. a) až d) nahrádza rozhodnutie o odňatí poľnohospodárskej pôdy a vyňatí lesného pozemku. Odsek 8 umožňuje predčasné užívanie nových pozemkov pri nespornom nároku. Podľa odseku 9 zanikajú ku dňu právoplatnosti nájomné vzťahy k pôvodným pozemkom (preto ich termín ohlasuje už § 8 ods. 7) a aktualizujú sa vinohradnícky register a register sadov a chmeľníc.
 
 Príklad: Rozhodnutie o schválení vykonania projektu nadobudne právoplatnosť 1. marca. Týmto dňom zaniká nájom poľnohospodárskeho podniku k pôvodným parcelám a vlastník môže nové pozemky prenajať podľa predpisov o nájme poľnohospodárskych pozemkov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/116/2019](https://obcan.justice.sk/content/public/item/3e0edb9b-21f7-42e1-bb7d-6b703eab68ee) — 23. 6. 2022, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-116-2019.md)
+  > „dovolací súd považuje v prvom rade za potrebné zdôrazniť, že zákon striktne rozlišuje medzi schválením projektu pozemkových úprav a medzi schválením vykonania projektu pozemkových úprav. Právny následok uvedený v § 14 ods. 4 zák. č. 330/1991 Zb. sa vzťahuje k schváleniu vykonania projektu pozemkových úprav, nie k schváleniu projektu pozemkových úprav.“
+  *Poznámka:* V súčasnom znení upravuje zánik pôvodných pozemkov a nadobudnutie vlastníctva dňom právoplatnosti rozhodnutia o schválení vykonania projektu pozemkových úprav § 14 ods. 5.
 
 #### Šiesty oddiel — Preukazovanie vlastníctva k pozemkom
 
@@ -573,6 +605,13 @@ Podľa odseku 1 vzniká združenie zápisom do registra združení účastníkov
 Odsek 2 obsahuje dôležitú procesnú záruku: výsledky hlasovania orgánov združenia neobmedzujú jednotlivých účastníkov v použití opravných prostriedkov. Združenie teda nie je zástupcom účastníkov v tom zmysle, že by jeho súhlas nahrádzal ich vlastné námietky. Odsek 3 umožňuje okresnému úradu a obci zvolať účastníkov ešte pred vznikom združenia na prerokovanie obvodu, vyňatých pozemkov a dôvodov úprav.
 
 Odsek 4 stanovuje, že združenie nevznikne, ak je v obvode projektu menej ako desať známych vlastníkov so známym pobytom; jeho práva a povinnosti potom vykonávajú priamo jednotliví účastníci. Typicky ide o jednoduché pozemkové úpravy menšieho rozsahu. Na túto situáciu nadväzuje § 7 ods. 4 písm. f), podľa ktorého sa vtedy nezriaďuje ani prípravný výbor.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/8/2024](https://obcan.justice.sk/content/public/item/ce859406-9e75-4c29-be3e-63b61e7d9ba9) — 29. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-8-2024.md)
+  > „Združenie účastníkov nie je formálne účastníkom pozemkových úprav v zmysle § 6 ods. 1 zákona č. 330/1991 Zb., ale osobitnou právnickou osobou, ktorej účelom je spolupracovať pri príprave a prerokúvaní úvodných podkladov, projektu pozemkových úprav a postupu jeho vykonania (§ 23 ods. 1 zákona č. 330/1991 Zb.).“
+  >
+  > „Spájanie vlastných subjektívnych práv sťažovateľky so združením účastníkov preto nebolo namieste, keďže združenie účastníkov v rámci pozemkových úprav v zmysle § 23 ods. 4 zákona č. 330/1991 Zb. ani nemusí vzniknúť.“
 
 ### § 24
 
@@ -807,6 +846,11 @@ Ustanovenie odkazuje na „§ 2 písm. a)“, čo zodpovedá pôvodnému členen
 *Poznámka pod čiarou:* [18] Zákon č. 71/1967 Zb.
 
 Ustanovenie § 30 vyjadruje subsidiaritu správneho poriadku: ak zákon neustanovuje inak, na konanie vo veciach pozemkových úprav sa použije správny poriadok. Odchýlky sú početné – napríklad nariadenie prípravného konania (§ 7 ods. 3), schválenie registra pôvodného stavu (§ 10 ods. 3), osobitné doručovanie verejnou vyhláškou (§ 8 ods. 4) či vylúčenie opravných prostriedkov (§ 4 ods. 5, § 8 ods. 6, § 14 ods. 5).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/8/2024](https://obcan.justice.sk/content/public/item/ce859406-9e75-4c29-be3e-63b61e7d9ba9) — 29. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-8-2024.md)
+  > „Pozemkové úpravy majú povahu administratívneho konania, na ktoré sa subsidiárne čiastočne vzťahuje správny poriadok (§ 30 zákona č. 330/1991 Zb.). Zjednodušene povedané pozemkové úpravy pozostávajú vo všeobecnosti z troch základných etáp, a to (i) prípravného konania, (ii) vypracovania projektu pozemkových úprav a (iii) vykonania projektu pozemkových úprav, pričom v jednotlivých etapách možno identifikovať viaceré (pod)etapy. Spoločným menovateľom pre dané etapy a (pod)etapy je skutočnosť, že (právoplatné) ukončenie jednej, je predpokladom pre nastúpenie nasledujúcej etapy, resp. (pod)etapy.“
 
 ### § 31
 

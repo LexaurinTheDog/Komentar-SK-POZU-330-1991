@@ -174,6 +174,14 @@ Ustanovenie § 34 otvára tretiu časť zákona a zriaďuje **Slovenský pozemko
 
 Príklad: Obec plánuje na štátnom pozemku materskú školu, ktorú územný plán vymedzuje ako stavbu vo verejnom záujme. Na základe záväzného stanoviska a rozhodnutia o stavebnom zámere jej fond pozemok prevedie bezodplatne; ak by škola nebola do piatich rokov skolaudovaná, fond môže odstúpiť od zmluvy alebo žiadať zmluvnú pokutu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/5/2018](https://www.nsud.sk/data/att/88b/522283.9c46b4.pdf) — 30. 7. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-5-2018.md)
+  > „Pokiaľ teda predmetom tohto správneho konania boli nehnuteľnosti vo vlastníctve Slovenskej republiky patriace do poľnohospodárskeho pôdneho fondu, potom v zmysle § 34 ods. 3 zákona č. 330/1991 Zb. v znení neskorších predpisov ich spravuje a v zmysle § 34 ods. 14 citovaného zákona koná pred súdom vo veciach týchto nehnuteľností práve Slovenský pozemkový fond. S touto osobou teda správny orgán správne konal ako so zástupcom povinnej osoby.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 34; súčasný § 34 ods. 14 upravuje bezodplatný prevod pozemkov do vlastníctva obce alebo vyššieho územného celku.
+- *NS SR* [5Tdo/56/2017](https://www.nsud.sk/data/att/a5a/685967.38bb81.pdf) — 23. 11. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Tdo-56-2017.md)
+  > „Slovenský pozemkový fond je právnická osoba, ktorá koná vo verejnom záujme a ktorému bola zákonom č. 330/1991 Zb. zverená právomoc spravovať poľnohospodárske nehnuteľnosti vo vlastníctve štátu, nakladať s pozemkami neznámych vlastníkov a v nadväznosti na to rozhodovať v súlade s ustanovením § 34 zákona č. 330/1991 Zb., t. j. bola mu zverená právomoc rozhodovať v oblasti verejnej správy.“
+
 ### § 34a
 
 **Znenie predpisu:**
@@ -511,6 +519,13 @@ Odsek 2 rieši praktickú otázku zastúpenia veľkého počtu spoluvlastníkov:
 Odsek 3 odkazuje pri pozemkoch zo spoločných lesných nehnuteľností (vrátane pasienkov zo spoločného lesa) na postup podľa predpisov o zániku niektorých užívacích práv.
 
 Príklad: Bývalí urbárnici nevedia preukázať veľkosť svojich podielov na spoločnej pasienkovej nehnuteľnosti. Ich podiely sa preto považujú za rovnaké.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/20/2021](https://obcan.justice.sk/content/public/item/e7ee2d89-8b3f-4773-af61-d1f97214dde8) — 6. 7. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-20-2021.md)
+  > „Pre prípad navrátenia vlastníctva k spoluvlastníckym podielom podielnikov v bývalých urbároch, komposesorátoch a podobných pozemkových spoločenstvách (§ 37 ods. 1 zákona č. 330/1991 Zb.), z dôvodu hospodárnosti konania, obsahuje podmienku na uplatňovanie nároku na vydanie nehnuteľnosti a nárokov vyplývajúcich zo spoluvlastníctva podielnikov v pozemkových spoločenstvách, a to určiť oprávnenými osobami (spoluvlastníkmi) spoločného zástupcu (spoločných zástupcov) spolu s určením spôsobu jeho (ich) konania, pričom na toto je potrebný súhlas majiteľov väčšiny podielov.“
+  >
+  > „V zmysle zákonného ustanovenia § 37 ods. 1 a 2 zákona č. 330/1991 Zb. bývalí členovia urbáru mohli poveriť svojho zástupcu na uplatnenie nároku na vydanie nehnuteľnosti. Toto poverenie však muselo byť zrozumiteľné, jednoznačné a formulované tak, aby bolo bez akýchkoľvek pochybností zrejmé, kto je povereným spoločným zástupcom, ktoré osoby poverenie udelili a na aký konkrétny právny úkon bolo udelené.“
 
 ### § 38
 
