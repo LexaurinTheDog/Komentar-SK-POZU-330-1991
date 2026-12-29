@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [330/1991 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1991/330/)
 
-Vyťažených bolo 15 judikatúrnych téz z 11 miestnych rozhodnutí.
+Vyťažených bolo 16 judikatúrnych téz z 12 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -32,6 +32,13 @@ Vyťažených bolo 15 judikatúrnych téz z 11 miestnych rozhodnutí.
 
 - *NSS SR* [1Svk/31/2025](judikatura/NSS-SR-1Svk-31-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/a4ad8abb-346c-4343-b7ec-0db5086b7d4e)) — 13. 2. 2026, rozsudok, citovaná pasáž
   > „register obnovenej evidencie pozemkov bol zapísaný do registra nehnuteľností, preto nebola dôvodná námietka sťažovateľky, že pozemkové úpravy boli nariadené v rozpore s ustanovením § 8 ods. 8 Zákona č. 330/1991 Zb. o pozemkových úpravách, podľa ktorého v katastrálnych územiach, v ktorých nebol zapísaný register obnovenej evidencie pozemkov, okresný úrad pozemkové úpravy nenariadi ani nepovolí.“
+
+### [§ 8i — Jednoduché pozemkové úpravy vykonávané na usporiadanie vlastníckych a užívacích pomerov k pozemkom pod stavbami, ktoré prešli z vlastníctva štátu na obce a vyššie územné celky](01-prva-cast-zakladne-ustanovenia-a-zaciatok-konania.md)
+
+- *NS SR* [8Cdo/64/2025](judikatura/NS-SR-8Cdo-64-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/8053baf7-cd84-4755-adb8-89c30f4df059)) — 25. 6. 2025, rozsudok, citovaná pasáž
+  > „Konkrétny postup týkajúci sa jednoduchých pozemkových úprav vykonávaných na usporiadanie vlastníckych a užívacích pomerov k pozemkom pod stavbami, ktoré prešli z vlastníctva štátu na obce a vyššie územné celky, je aktuálne upravený v § 8i zákona č. 330/1991 Zb. V § 4 zákona č. 66/2009 Z. z. je upravené zákonné vecné bremeno, ktoré vzniká na pozemkoch pod stavbami, ktoré prešli do vlastníctva obcí a vyšších územných celkov. Z odseku 2 tohto ustanovenia vyplýva, že zákonné vecné bremeno je dočasné riešenie, a to pokiaľ nedôjde k pozemkovým úpravám v príslušnom katastrálnom území.“
+  >
+  > „Vecné bremeno podľa zákona č. 66/2009 Z. z. nie je mienené na trvalé usporiadanie vzťahov k pozemkom pod stavbami obcí a vyšších územných celkov. Zmyslom tohto zákona je upraviť spôsob ako vlastníkom pozemkov pod stavbami obcí a vyšších územných celkov poskytnúť adekvátnu náhradu za ich pozemok (zámenou alebo spôsobom podľa zákona č. 330/1991 Zb.).“
 
 ### [§ 9 — Úvodné podklady](02-prva-cast-konanie-projekt-naklady-a-spolocne-ustanovenia.md)
 
