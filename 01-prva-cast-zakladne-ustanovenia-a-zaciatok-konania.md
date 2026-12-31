@@ -336,6 +336,10 @@ Príklad: Vinohradník pred rokmi so súhlasom vlastníka vysadil vinicu na cudz
 
 #### Druhý oddiel — Konanie o začatí pozemkových úprav
 
+**Účastníctvo a spôsob oznámenia.** V bode 14 súd pri posúdení námietky nedoručenia zahrnul do okruhu účastníkov aj osoby, ktorých iné práva mohli byť dotknuté. Účasť na konaní odlíšil od individuálneho doručenia rozhodnutia o schválení vykonania projektu.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 30. 3. 2017, [12Co/206/2014](https://obcan.justice.sk/content/public/item/6c7d6054-48b8-4168-b7b8-a8affdb4697f), ECLI:SK:KSBB:2017:6311206194.1.*
+
 ### § 7
 
 **Znenie predpisu:**

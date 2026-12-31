@@ -70,6 +70,10 @@ Odsek 2 obmedzuje opravu v záujme ochrany tretích osôb: ak vlastníctvo pozem
 
 Príklad: Tri roky po skončení úprav sa zistí, že v registri nového stavu bol nový pozemok omylom pridelený inému vlastníkovi s rovnakým menom. Ak pozemok medzitým nebol prevedený, okresný úrad chybu opraví rozhodnutím podľa § 42c.
 
+**Chybné údaje projektu.** Bod 13 opisuje osobitný postup pred pozemkovým úradom na zmenu registrov a vykonania projektu. Pri aplikácii vtedajšej úpravy súd vymedzil čas na rozhodnutie do 15. mája 2014. Žalobcovia tento postup nevyužili.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 30. 3. 2017, [12Co/206/2014](https://obcan.justice.sk/content/public/item/6c7d6054-48b8-4168-b7b8-a8affdb4697f), ECLI:SK:KSBB:2017:6311206194.1.*
+
 ### § 42d
 
 **Znenie predpisu:**

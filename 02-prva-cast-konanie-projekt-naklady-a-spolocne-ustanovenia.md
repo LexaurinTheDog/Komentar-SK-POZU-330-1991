@@ -280,6 +280,10 @@ Príklad: Vlastník mal pozemky v hodnote 10 000 eur a výmere 2 ha. Nové pozem
   > „Zároveň v súlade s riadne schválenými a teda platnými a záväznými ZUNP, ako aj v súlade s ustanovením § 11 ods. 19 zákona č. 330/1991 Zb. sa malo vlastníctvo k takémuto zariadeniu previezť na obec. Náhradou za uvedené prevedenie vlastníckeho práva (resp. obmedzenie vlastníckeho práva žalobcu) bolo vecné plnenie obce … a to správa a údržba uvedenej cesty. Nemožno preto dať za pravdu žalobcovi, že došlo de facto k vyvlastneniu jeho pozemku bez náhrady a v rozpore so zákonmi i ústavou.“
   *Poznámka:* Rozhodnutie vychádza zo znenia účinného v roku 2013; nadobudnutie vlastníctva obcou k pozemkom so spoločnými zariadeniami a opatreniami za náhradu vo forme ich správy a údržby upravuje aj súčasný § 11 ods. 19.
 
+**Vyrovnanie po zániku pôvodnej parcely.** Okresný súd odlíšil majetkové právo na vyrovnanie od pokračovania vlastníctva k tej istej veci. Pri náhrade novým pozemkom vysvetlil, prečo pôvodné vlastníctvo samo osebe nepreukazuje spoluvlastníctvo ku konkrétnej novovytvorenej parcele.
+
+*Okresný súd Brezno, rozsudok zo dňa 8. 10. 2013, [6C/291/2011](https://obcan.justice.sk/content/public/item/29cf9a2e-28a3-455e-b83d-acfc7ef7daa0), ECLI:SK:OSBR:2013:6311206194.7.*
+
 ### § 12 — Projekt pozemkových úprav
 
 **Znenie predpisu:**
@@ -471,6 +475,10 @@ Príklad: Rozhodnutie o schválení vykonania projektu nadobudne právoplatnosť
   *Poznámka:* V súčasnom znení upravuje zánik pôvodných pozemkov a nadobudnutie vlastníctva dňom právoplatnosti rozhodnutia o schválení vykonania projektu pozemkových úprav § 14 ods. 5.
 
 #### Šiesty oddiel — Preukazovanie vlastníctva k pozemkom
+
+**Schválenie vykonania projektu.** Podľa bodov 13 a 14 súd pri použití úpravy z marca 2009 rozlíšil vydanie rozhodnutia 25. marca a jeho právoplatnosť 15. mája 2009. V danom prípade spojil nadobudnutie vlastníctva alebo práva na vyrovnanie s druhým dátumom.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 30. 3. 2017, [12Co/206/2014](https://obcan.justice.sk/content/public/item/6c7d6054-48b8-4168-b7b8-a8affdb4697f), ECLI:SK:KSBB:2017:6311206194.1.*
 
 ### § 17
 
